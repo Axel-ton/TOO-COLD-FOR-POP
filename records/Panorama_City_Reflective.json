@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "music_artifact",
+  "artifact_id": "PENDING-UUID",
+  "identity": {
+    "title": "Panorama City Reflective",
+    "alternate_titles": [
+      "Panorama"
+    ],
+    "artist": "Lil Tundra",
+    "credited_creator": "Eric Wesley Axelton",
+    "project_tags": [
+      "Zombie Bay Funk Trap",
+      "Haunted Hoard",
+      "Hot Commodity Records"
+    ]
+  },
+  "creation": {
+    "creation_date": null,
+    "creation_datetime": null,
+    "date_status": "PENDING_SUNO_CONFIRMATION",
+    "date_source": "Suno account/library metadata requested; not yet verified",
+    "ingestion_date": null
+  },
+  "source": {
+    "source_type": "user-submitted lyrics in ChatGPT conversation",
+    "lyrics_file": "lyrics/Panorama_City_Reflective.md",
+    "original_audio_filename": null,
+    "original_audio_sha256": null,
+    "suno_account": null,
+    "suno_clip_id": null,
+    "source_url": null,
+    "source_verification": "PENDING"
+  },
+  "ownership": {
+    "author_claim": "Eric Wesley Axelton",
+    "evidence_status": "CLAIM_RECORDED_SUPPORTING_SOURCE_PENDING"
+  },
+  "integrity": {
+    "hash_algorithm": "SHA-256",
+    "lyrics_sha256": null,
+    "manifest_sha256": null,
+    "hash_status": "PENDING_GENERATION_FROM_CANONICAL_FILE"
+  },
+  "preservation": {
+    "original_text_policy": "IMMUTABLE",
+    "corrections_policy": "CREATE_NEW_VERSION; NEVER_OVERWRITE_ORIGINAL",
+    "interpretation_policy": "STORE_SEPARATELY_FROM_SOURCE"
+  },
+  "technical_interpretation": {
+    "status": "INTERPRETIVE_ONLY",
+    "tags": [
+      "FENCE_HOPPING",
+      "TRUST_BOUNDARY_BYPASS",
+      "HONEYPOT",
+      "IDENTITY_CONCEALMENT"
+    ],
+    "disclaimer": "These are interpretive tags, not proof that the lyrics reproduce a technical exploit."
+  },
+  "lyrics": "(whispers) Zombie eat my brain…\nPanorama City Reflective… Panorama…\n\nFoghorn low, in the hoodie at night\nGreen bulldog drift under fences tight\nDogs looking for me, hiding on my belly under the tree\nHop a fence or two just to get on a new level with the crew\n\nCoiled like a viper, sidewinder slide\nQuick-strike, venomous punch to the jaw, you might die\nCold wrist, street steam, black hoodie on my frame\nCash in a rubber band, quiet in the van, no name\n\nI got souls coming out my forehead and my nose like the pores\nAs if I was getting sores, when I snores, I don't even knows\nI ignores everything that comes, NORs in the comics\nSlimer with the robbies, robotics, timers, extraordinary connivers\n\nHoody on, yeah I'm moody as hell\nBoa lecture, every word leave a welt\nElectrified rattlers, charging my veins\nWhole plan written in a left-hand scan, no chains\n\nTruth drenched over like boiling acid rain\nDevour bones and membranes—it’s all the same\nOrganic tissue, H₂SO₄, gets it done the same way\nI shine like the hi-hat as it glistens on the listen, hey\n\nLittle ripples on Ripley’s Believe It or Not\nThoughts stuck heavy, not the ones giving foot massages or whatnots\nBay funk in the trunk, trap mud on my soles\nHaunted horde in the cut, collecting these souls\n\n[HOOK]\nRun up, shut up, don’t get caught after night\nVenom in the hoodie, mood on fight\nDrip heavy, let it sting\nSlide through the dark on that liquid gold wing\n\nRun up, shut up, don’t get caught after night\nVenom in the hoodie, mood on slaughter, mood on fight\nDrip heavy, let it sting\nSlide through the dark on that liquid gold wing\n\n[DROP]\nBang bang, I shot ’em down\nBang bang, beneath the Bay they’re found\nBang bang, that sizzle sound\nBang bang, the acid hits the ground\n\nNumber 77, give it my way, A-OK\nUp here in the blissful AK, moves they never play\nWhen I slide through the dark, you just watch, you just freeze\nNine lives spent, that’s a dime on a dollar in the breeze\n\nEntire my attire say “set to retire”\nBut I’m wide-eyed, wired, a ghost in the briars\nGardner better not slither in the plot that I tend\nEvery root that you touch is a road to the end\n\nBay funk in the trunk, trap mud on my soles\nCommodity stamped on the tag of the threat, it unfolds\nWrite your name in the dirt, let the earth place the bet\nIf it shine in the dark, then it’s tied to the ring, that’s set\n\nI got souls coming out my forehead, out my nose like the pores\nHaunted horde in the frame, kicking down all the doors\nDogs looking for me, hiding on my belly under the tree\nPanorama Bay, where the dead slide free\n\n[HOOK – MASH]\nRun up, shut up, don’t get caught after night\nVenom in the hoodie, Liltundra in my veins\nHaunted horde lurking in the cracks of the frame\nHot commodity, I haunt what I want\n\nDrip heavy, let it sting\nSlide through the dark on that liquid gold wing\nIf you feel that chill in your spine, that’s the front\nPanorama City in the fog, where the hunted all hunt\n\nBang bang, I shot ’em down\nVenom in the hoodie in the Panorama town\nBang bang, that sizzle sound\nHaunted horde in the cut, collecting these souls around\n\nOrganic tissue… it’s all the same\nPanorama City Reflective fading in the frame…\nSlide through the dark on that liquid gold wing."
+}
