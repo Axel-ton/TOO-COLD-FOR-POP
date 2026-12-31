@@ -1,0 +1,53 @@
+schema_version: "1.0.0"
+record_type: "music_artifact"
+artifact_id: "PENDING-UUID"
+title: "Panorama City Reflective"
+alternate_titles:
+  - "Panorama"
+artist: "Lil Tundra"
+credited_creator: "Eric Wesley Axelton"
+project_tags:
+  - "Zombie Bay Funk Trap"
+  - "Haunted Hoard"
+  - "Hot Commodity Records"
+artifact_status: "PRESERVED_PENDING_SOURCE_RECONCILIATION"
+creation:
+  creation_date: null
+  creation_datetime: null
+  date_status: "PENDING_SUNO_CONFIRMATION"
+  date_source: "Suno account/library metadata requested; not yet verified"
+  ingestion_date: null
+source:
+  source_type: "user-submitted lyrics in ChatGPT conversation"
+  original_audio_filename: null
+  original_audio_sha256: null
+  suno_account: null
+  suno_clip_id: null
+  source_url: null
+  source_verification: "PENDING"
+ownership:
+  author_claim: "Eric Wesley Axelton"
+  evidence_status: "CLAIM_RECORDED_SUPPORTING_SOURCE_PENDING"
+integrity:
+  hash_algorithm: "SHA-256"
+  lyrics_sha256: null
+  manifest_sha256: null
+  hash_status: "PENDING_GENERATION_FROM_CANONICAL_FILE"
+preservation:
+  original_text_policy: "IMMUTABLE"
+  corrections_policy: "CREATE_NEW_VERSION; NEVER_OVERWRITE_ORIGINAL"
+  interpretation_policy: "STORE_SEPARATELY_FROM_SOURCE"
+technical_interpretation:
+  status: "INTERPRETIVE_ONLY"
+  tags:
+    - "FENCE_HOPPING"
+    - "TRUST_BOUNDARY_BYPASS"
+    - "HONEYPOT"
+    - "IDENTITY_CONCEALMENT"
+  disclaimer: "These are interpretive tags, not proof that the lyrics reproduce a technical exploit."
+lyrics_file: "lyrics/Panorama_City_Reflective.md"
+evidence:
+  - type: "original_audio"
+    status: "NOT_YET_ATTACHED"
+  - type: "Suno_creation_metadata"
+    status: "AWAITING_PROVIDER_CONFIRMATION"
