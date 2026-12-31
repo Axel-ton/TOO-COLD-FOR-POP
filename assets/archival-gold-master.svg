@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+<title id="title">Too Cold for Pop — Archival Gold Master</title>
+<desc id="desc">A gold vinyl record in a black and gold archival frame with an empty creation-date field.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f4708"/><stop offset=".22" stop-color="#f8df80"/><stop offset=".48" stop-color="#b77b13"/><stop offset=".72" stop-color="#fff0a8"/><stop offset="1" stop-color="#80510a"/></linearGradient>
+  <radialGradient id="disc"><stop offset="0" stop-color="#f9e6a0"/><stop offset=".13" stop-color="#b27a18"/><stop offset=".45" stop-color="#e6bd50"/><stop offset=".75" stop-color="#9a6713"/><stop offset="1" stop-color="#f5d978"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="1200" fill="#090b10"/>
+<rect x="35" y="35" width="1130" height="1130" rx="12" fill="#11151c" stroke="url(#gold)" stroke-width="18"/>
+<rect x="58" y="58" width="1084" height="1084" fill="none" stroke="#8f8c83" stroke-width="3"/>
+<circle cx="600" cy="475" r="374" fill="#000" opacity=".55" filter="url(#shadow)"/>
+<circle cx="600" cy="455" r="365" fill="url(#disc)" stroke="#f4d77a" stroke-width="8"/>
+<circle cx="600" cy="455" r="330" fill="none" stroke="#7e5715" stroke-width="2"/>
+<circle cx="600" cy="455" r="300" fill="none" stroke="#f6df91" stroke-width="2"/>
+<circle cx="600" cy="455" r="260" fill="none" stroke="#795014" stroke-width="2"/>
+<circle cx="600" cy="455" r="220" fill="none" stroke="#f8e49f" stroke-width="2"/>
+<circle cx="600" cy="455" r="180" fill="none" stroke="#795014" stroke-width="2"/>
+<circle cx="600" cy="455" r="150" fill="#d8b35a" stroke="#5e4215" stroke-width="8"/>
+<circle cx="600" cy="455" r="12" fill="#171717"/>
+<text x="600" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="49" font-weight="900" letter-spacing="3" fill="#171717">TOO COLD</text>
+<text x="600" y="462" text-anchor="middle" font-family="Arial,sans-serif" font-size="49" font-weight="900" letter-spacing="3" fill="#171717">FOR POP</text>
+<path d="M480 492 H720" stroke="#171717" stroke-width="3"/>
+<text x="600" y="535" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="8" fill="#171717">LIL TUNDRA</text>
+<rect x="170" y="875" width="860" height="205" rx="8" fill="#17191e" stroke="url(#gold)" stroke-width="10"/>
+<text x="600" y="940" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="6" fill="#e8c66d">ARCHIVAL GOLD MASTER</text>
+<path d="M280 965 H920" stroke="#b58a36" stroke-width="2"/>
+<text x="600" y="1015" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" letter-spacing="5" fill="#f1dfaa">HISTORY PRESERVED</text>
+<text x="600" y="1055" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#e6d6b2">LIL TUNDRA  •  CREATION DATE: PENDING SUNO CONFIRMATION</text>
+<text x="600" y="1120" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" fill="#9f9a8c">ARCHIVAL ARTWORK — NOT A SALES CERTIFICATION</text>
+</svg>
