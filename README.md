@@ -37,3 +37,18 @@ The existing [LICENSE.md](LICENSE.md) states an all-rights-reserved policy. Acce
 - Add a dated changelog and file manifest with SHA-256 hashes.
 - Identify which assets are original, licensed, generated, or pending clearance.
 - Keep any registration receipts in a private evidence archive rather than publishing personal or sensitive information.
+
+## Archival expansion
+
+The repository now also contains an immutable-source music archive structure.
+
+- [Panorama City Reflective — original submitted lyrics](lyrics/Panorama_City_Reflective.md)
+- [Panorama City Reflective — YAML record](records/Panorama_City_Reflective.yaml)
+- [Panorama City Reflective — JSON record](records/Panorama_City_Reflective.json)
+- [Music artifact JSON Schema](schemas/music-artifact.schema.json)
+- [Archive history and preservation policy](documentation/ARCHIVE_HISTORY_POLICY.md)
+- [Archival Gold Master artwork (SVG)](assets/archival-gold-master.svg)
+
+Creation dates for newly ingested songs remain placeholders until confirmed against Suno/provider metadata. Git commit dates record archive activity, not original song creation. Original repository files and prior commits are retained; corrections must be added as new versions rather than silently replacing source artifacts.
+
+The gold-record artwork is commemorative archival artwork, not an RIAA award or sales certification.
