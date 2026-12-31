@@ -1,25 +1,39 @@
-# TOO-COLD-FOR-POP
+# Too Cold for Pop
 
-**Artist:** Eric Wesley Axelton  
-**Genre:** Screamo / Trap / Sad Boy / Emo Fusion
+**Artist / credited creator:** Eric Wesley Axelton (Lil Tundra)  
+**Format:** Song documentation and production record  
+**Status:** Creative documentation archive
 
-A genre-bending heartbreak anthem blending screamo, trap, and sad boy vibes.
+## Overview
 
----
+This repository organizes materials associated with the song *Too Cold for Pop*, including timestamped lyrics, DAW notes, metadata, and supporting production assets.
 
 ## Contents
 
-- Timestamped lyrics  
-- Stem labels and notes  
-- DAW layout with timestamps  
-- Copyright proof sheet (PDF)  
-- Copyright registration guide  
-- Cover art placeholder
+- Timestamped lyric and arrangement records.
+- DAW timing notes.
+- Metadata template and supporting documentation.
+- Asset, lyric, stem, and production folders.
 
----
+## How to use
 
-## Usage
+1. Start with the timestamped lyric and DAW notes.
+2. Use the metadata template to maintain consistent track information.
+3. Keep original source files unchanged; work from copies when preparing edits or mixes.
+4. Record revisions with dates and clear version labels.
+5. Verify ownership and permissions for every included stem, sample, voice, and third-party asset before distribution or registration.
 
-This repo contains all necessary documentation and proof of authorship for the song "Too Cold for Pop," written and composed by Eric Wesley Axelton. Use these materials for collaboration, production, or copyright registration.
+## Release and registration status
 
----
+This repository is a documentation archive. It does not establish that the work has been registered with a copyright office, distributed, or cleared for commercial release. Verify those steps separately and retain official receipts.
+
+## Rights
+
+The existing [LICENSE.md](LICENSE.md) states an all-rights-reserved policy. Access to the repository does not authorize copying, adaptation, distribution, commercial exploitation, or AI training use. Third-party materials remain subject to their own rights and licenses.
+
+## Suggested next steps
+
+- Reconcile the root and nested asset folders.
+- Add a dated changelog and file manifest with SHA-256 hashes.
+- Identify which assets are original, licensed, generated, or pending clearance.
+- Keep any registration receipts in a private evidence archive rather than publishing personal or sensitive information.
